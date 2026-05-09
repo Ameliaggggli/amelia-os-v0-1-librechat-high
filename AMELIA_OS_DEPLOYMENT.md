@@ -13,6 +13,8 @@ This repo is LibreChat with a thin Amelia OS configuration layer. It keeps v0.1 
 2. In Railway, create a new project from GitHub and select this repo, or use the official LibreChat Railway template and point it to this fork.
 3. Add Railway services required by the official template. Railway should provision the LibreChat app plus its database services through the template flow.
 4. Copy variables from `.env.railway.example` into Railway Variables.
+   - If deploying this GitHub repo directly, keep `CONFIG_PATH=librechat.yaml`.
+   - If using the official Railway LibreChat template, set `CONFIG_PATH=https://raw.githubusercontent.com/Ameliaggggli/amelia-os-v0-1-librechat-high/main/librechat.yaml` so the template image loads the Amelia OS agents.
 5. Add real values for:
    - `OPENAI_API_KEY`
    - `ANTHROPIC_API_KEY`
