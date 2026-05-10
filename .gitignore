@@ -85,6 +85,7 @@ my.secrets
 !**/.env.test.example
 cache.json
 api/data/
+amelia_outbox/
 owner.yml
 archive
 .vscode/settings.json
